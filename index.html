@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportPulse | Live Scores, News & Highlights</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e50914;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #e50914;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com') no-repeat center center/cover;
+            height: 60vh;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 0 5%;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            max-width: 600px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #e50914;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        /* News Feed Grid */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .card-content h3 {
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* Sidebar & Scores */
+        .sidebar {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            height: fit-content;
+        }
+        .sidebar h2 {
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e50914;
+            padding-bottom: 5px;
+        }
+        .match-box {
+            background: #f9f9f9;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            border-left: 4px solid #e50914;
+        }
+        .match-teams {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+        .match-status {
+            font-size: 0.85rem;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #777;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">SportPulse</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Football</a></li>
+                <li><a href="#">Basketball</a></li>
+                <li><a href="#">Cricket</a></li>
+                <li><a href="#">F1</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section / Featured News -->
+    <section class="hero">
+        <h1>Championship Finals Live This Weekend</h1>
+        <p>Get the latest previews, player interviews, and expert predictions right here.</p>
+        <a href="#" class="btn">Read Preview</a>
+    </section>
+
+    <!-- Main Content Layout -->
+    <div class="container">
+        
+        <!-- Recent News Grid -->
+        <main>
+            <h2 style="margin-bottom: 20px;">Latest Headlines</h2>
+            <div class="news-grid">
+                <div class="card">
+                    <img src="https://unsplash.com" alt="Running match">
+                    <div class="card-content">
+                        <h3>Breakthrough Record Set in Athletics Today</h3>
+                        <p>A stunning performance leaves fans and competitors completely speechless.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://unsplash.com" alt="Stadium">
+                    <div class="card-content">
+                        <h3>New Stadium Infrastructure Revealed</h3>
+                        <p>The highly anticipated stadium promises an unparalleled fan experience.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://unsplash.com" alt="Basketball hoop">
+                    <div class="card-content">
+                        <h3>Underdog Team Secures Playoff Position</h3>
+                        <p>Against all odds, the local favorites secure their path to victory.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar / Live Scores -->
+        <aside class="sidebar">
+            <h2>Live Scores</h2>
+            
+            <div class="match-box">
+                <div class="match-teams">
+                    <span>United FC</span>
+                    <span>2</span>
+                </div>
+                <div class="match-teams">
+                    <span>City Rovers</span>
+                    <span>1</span>
+                </div>
+                <div class="match-status">Full Time</div>
+            </div>
+
+            <div class="match-box">
+                <div class="match-teams">
+                    <span>Lions Basketball</span>
+                    <span>88</span>
+                </div>
+                <div class="match-teams">
+                    <span>Warriors</span>
+                    <span>92</span>
+                </div>
+                <div class="match-status">4th Quarter - Live</div>
+            </div>
+
+            <div class="match-box">
+                <div class="match-teams">
+                    <span>Titans Cricket</span>
+                    <span>--</span>
+                </div>
+                <div class="match-teams">
+                    <span>Strikers CC</span>
+                    <span>--</span>
+                </div>
+                <div class="match-status">Starts at 18:00</div>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 SportPulse. All rights reserved. Powered by GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
